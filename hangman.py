@@ -4,15 +4,15 @@ words = ["Apple" , "Mango" , "Banana" , "Pineapple" , "Oranges"]
 
 word = random.choice(words)
 
-print("\n==============================")
-print("\tHANGMAN GAME")
-print("==============================")
-print("2. Instructions")
-print("1. Start Game")
-print("3. Exit")
-
 
 while True:
+    print("\n\n\n==============================")
+    print("\tHANGMAN GAME")
+    print("==============================")
+    print("2. Instructions")
+    print("1. Start Game")
+    print("3. Exit")
+    
     choice = int(input('Enter Your Choice: '))
     if choice == 1:
         print("\nStarting Hangman Game...")
